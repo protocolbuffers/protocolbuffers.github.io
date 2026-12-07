@@ -191,9 +191,9 @@ file (not nested inside a message definition); in that case the siblings include
 enums defined in other files that set the same package, where protoc may not be
 able to detect the collision has occurred at code generation time.
 
-A future Edition will add support for scoped enums, which will eliminate the
-need to manually prefix each enum value and enable this to be written succinctly
-as `TIER1 = 1`.
+A future Edition will add support for scoped
+enums , which will eliminate the need to manually
+prefix each enum value and enable this to be written succinctly as `TIER1 = 1`.
 
 Until then, to avoid these risks, it is strongly recommended to follow one of
 the practices covered in the following sections.
