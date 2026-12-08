@@ -90,7 +90,7 @@ semantically acting as borrows, without there being any eagerly allocated Rust
 memory for those instances ahead of time.</p><h2 id=non-std>Non-Std Types</h2><h3 id=corresponding-std>Simple Types Which May Have a Directly Corresponding Std Type</h3><p>In some cases the Rust Protobuf API may choose to create our own types where a
 corresponding std type exists with the same name, where the current
 implementation may even simply wrap the std type, for example
-<code>protobuf::UTF8Error</code>.</p><p>Using these types rather than std types gives us more flexibility in optimizing
+<code>protobuf::Utf8Error</code>.</p><p>Using these types rather than std types gives us more flexibility in optimizing
 the implementation in the future. While our current implementation uses the Rust
 std UTF-8 validation today, by creating our own <code>protobuf::Utf8Error</code> type it
 enables us to change the implementation to use the highly optimized C++
