@@ -166,7 +166,7 @@ memory for those instances ahead of time.
 In some cases the Rust Protobuf API may choose to create our own types where a
 corresponding std type exists with the same name, where the current
 implementation may even simply wrap the std type, for example
-`protobuf::UTF8Error`.
+`protobuf::Utf8Error`.
 
 Using these types rather than std types gives us more flexibility in optimizing
 the implementation in the future. While our current implementation uses the Rust
