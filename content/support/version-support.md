@@ -12,15 +12,15 @@ type = "docs"
 
 Language | Active Support | Maintenance Only      | Minimum Gencode
 -------- | -------------- | --------------------- | ---------------
-protoc   | 36.x           | 33.x, 25.x (for Java) |
-C++      | 7.36.x         | 6.33.x                | Exact Match
-C#       | 3.36.x         |                       | 3.0.0
+protoc   | 37.x           | 33.x, 25.x (for Java) |
+C++      | 7.37.x         | 6.33.x                | Exact Match
+C#       | 3.37.x         |                       | 3.0.0
 Go       | 1.36.x         |                       | 1.20.0
-Java     | 4.36.x         | 3.25.x                | 3.0.0
-ObjC     | 5.36.x         | 4.33.x                | 4.30.0
-PHP      | 5.36.x         | 4.33.x                | 4.26.0
-Python   | 7.36.x         | 6.33.x                | [3.20.0](https://protobuf.dev/support/cross-version-runtime-guarantee#python)
-Ruby     | 4.36.x         |                       | 3.0.0
+Java     | 4.37.x         | 3.25.x                | 3.0.0
+ObjC     | 5.37.x         | 4.33.x                | 4.30.0
+PHP      | 5.37.x         | 4.33.x                | 4.26.0
+Python   | 7.37.x         | 6.33.x                | [3.20.0](https://protobuf.dev/support/cross-version-runtime-guarantee#python)
+Ruby     | 4.37.x         |                       | 3.0.0
 
 ### Minimum Supported Gencode {#min-gencode}
 
@@ -203,7 +203,6 @@ appear in *italics* and might change.
   <tr>
     <th>Protobuf C++</th>
     <th>protoc</th>
-    <th class="y23q4"><span>23Q4</span></th>
     <th class="y24q1"><span>24Q1</span></th>
     <th class="y24q2"><span>24Q2</span></th>
     <th class="y24q3"><span>24Q3</span></th>
@@ -215,11 +214,11 @@ appear in *italics* and might change.
     <th class="y26q1"><span>26Q1</span></th>
     <th class="y26q2"><span>26Q2</span></th>
     <th class="y26q3"><span>26Q3</span></th>
+    <th class="y26q4"><span>26Q4</span></th>
   </tr>
   <tr class="end-of-life">
     <th>4.x</th>
     <td>22.x-25.x</td>
-    <td class="y23q4 active">4.25</td>
     <td class="y24q1 maintenance" colspan=4>4.25</td>
     <td class="y25q1"></td>
     <td class="y25q2"></td>
@@ -228,11 +227,11 @@ appear in *italics* and might change.
     <td class="y26q1"></td>
     <td class="y26q2"></td>
     <td class="y26q3"></td>
+    <td class="y26q4"></td>
   </tr>
   <tr class="end-of-life">
     <th>5.x</th>
     <td>26.x-29.x</td>
-    <td class="y23q4"></td>
     <td class="y24q1 active">5.26</td>
     <td class="y24q2 active">5.27</td>
     <td class="y24q3 active">5.28</td>
@@ -241,11 +240,11 @@ appear in *italics* and might change.
     <td class="y26q1"></td>
     <td class="y26q2"></td>
     <td class="y26q3"></td>
+    <td class="y26q4"></td>
   </tr>
   <tr class="maintenance">
     <th>6.x</th>
     <td>30.x-33.x</td>
-    <td class="y23q4"></td>
     <td class="y24q1"></td>
     <td class="y24q2"></td>
     <td class="y24q3"></td>
@@ -254,14 +253,11 @@ appear in *italics* and might change.
     <td class="y25q2 active">6.31</td>
     <td class="y25q3 active">6.32</td>
     <td class="y25q4 active">6.33</td>
-    <td class="y26q1 maintenance">6.33</td>
-    <td class="y26q2 maintenance">6.33</td>
-    <td class="y26q3 maintenance">6.33</td>
+    <td class="y26q1 maintenance" colspan=4>6.33</td>
   </tr>
   <tr class="active">
     <th>7.x</th>
     <td>34.x+</td>
-    <td class="y23q4"></td>
     <td class="y24q1"></td>
     <td class="y24q2"></td>
     <td class="y24q3"></td>
@@ -273,6 +269,7 @@ appear in *italics* and might change.
     <td class="y26q1 active">7.34</td>
     <td class="y26q2 active">7.35</td>
     <td class="y26q3 active">7.36</td>
+    <td class="y26q4 active">7.37</td>
   </tr>
 </table>
 
@@ -306,7 +303,6 @@ For supported versions, see the
   <tr>
     <th>Protobuf C#</th>
     <th>protoc</th>
-    <th class="y23q4"><span>23Q4</span></th>
     <th class="y24q1"><span>24Q1</span></th>
     <th class="y24q2"><span>24Q2</span></th>
     <th class="y24q3"><span>24Q3</span></th>
@@ -318,11 +314,11 @@ For supported versions, see the
     <th class="y26q1"><span>26Q1</span></th>
     <th class="y26q2"><span>26Q2</span></th>
     <th class="y26q3"><span>26Q3</span></th>
+    <th class="y26q4"><span>26Q4</span></th>
   </tr>
   <tr class="active">
     <th>3.x</th>
     <td>21.x+</td>
-    <td class="y23q4 active">3.25</td>
     <td class="y24q1 active">3.26</td>
     <td class="y24q2 active">3.27</td>
     <td class="y24q3 active">3.28</td>
@@ -334,6 +330,7 @@ For supported versions, see the
     <td class="y26q1 active">3.34</td>
     <td class="y26q2 active">3.35</td>
     <td class="y26q3 active">3.36</td>
+    <td class="y26q4 active">3.37</td>
   </tr>
 </table>
 
@@ -368,8 +365,6 @@ For specific versions supported, see
   <tr>
     <th>Protobuf Go</th>
     <th>protoc</th>
-    <th class="y23q3"><span>23Q3</span></th>
-    <th class="y23q4"><span>23Q4</span></th>
     <th class="y24q1"><span>24Q1</span></th>
     <th class="y24q2"><span>24Q2</span></th>
     <th class="y24q3"><span>24Q3</span></th>
@@ -381,12 +376,11 @@ For specific versions supported, see
     <th class="y26q1"><span>26Q1</span></th>
     <th class="y26q2"><span>26Q2</span></th>
     <th class="y26q3"><span>26Q3</span></th>
+    <th class="y26q4"><span>26Q4</span></th>
   </tr>
   <tr class="active">
     <th>1.x</th>
     <td>36.x+</td>
-    <td class="y23q3 active">1.31</td>
-    <td class="y23q4 active">1.32</td>
     <td class="y24q1 active">1.33</td>
     <td class="y24q2 active">1.34</td>
     <td class="y24q3 active">1.34</td>
@@ -398,6 +392,7 @@ For specific versions supported, see
     <td class="y26q1 active">1.36</td>
     <td class="y26q2 active">1.36</td>
     <td class="y26q3 active">1.36</td>
+    <td class="y26q4 active">1.36</td>
   </tr>
 </table>
 
@@ -449,7 +444,6 @@ For supported versions, see the
   <tr>
     <th>Protobuf Java</th>
     <th>protoc</th>
-    <th class="y23q4"><span>23Q4</span></th>
     <th class="y24q1"><span>24Q1</span></th>
     <th class="y24q2"><span>24Q2</span></th>
     <th class="y24q3"><span>24Q3</span></th>
@@ -461,17 +455,16 @@ For supported versions, see the
     <th class="y26q1"><span>26Q1</span></th>
     <th class="y26q2"><span>26Q2</span></th>
     <th class="y26q3"><span>26Q3</span></th>
+    <th class="y26q4"><span>26Q4</span></th>
   </tr>
   <tr class="maintenance">
     <th>3.x</th>
     <td>21.x-25.x</td>
-    <td class="y23q4 active">3.25</td>
-    <td class="y24q1 maintenance" colspan=11>3.25</td>
+    <td class="y24q1 maintenance" colspan=12>3.25</td>
   </tr>
   <tr class="active">
     <th>4.x</th>
     <td>26.x+</td>
-    <td class="y23q4"></td>
     <td class="y24q1 active">4.26</td>
     <td class="y24q2 active">4.27</td>
     <td class="y24q3 active">4.28</td>
@@ -483,6 +476,7 @@ For supported versions, see the
     <td class="y26q1 active">4.34</td>
     <td class="y26q2 active">4.35</td>
     <td class="y26q3 active">4.36</td>
+    <td class="y26q4 active">4.37</td>
   </tr>
 </table>
 
@@ -537,7 +531,6 @@ We support whichever version is lower.
   <tr>
     <th>Protobuf Objective-C</th>
     <th>protoc</th>
-    <th class="y23q4"><span>23Q4</span></th>
     <th class="y24q1"><span>24Q1</span></th>
     <th class="y24q2"><span>24Q2</span></th>
     <th class="y24q3"><span>24Q3</span></th>
@@ -549,11 +542,11 @@ We support whichever version is lower.
     <th class="y26q1"><span>26Q1</span></th>
     <th class="y26q2"><span>26Q2</span></th>
     <th class="y26q3"><span>26Q3</span></th>
+    <th class="y26q4"><span>26Q4</span></th>
   </tr>
   <tr class="end-of-life">
     <th>3.x</th>
     <td>21.x-29.x</td>
-    <td class="y23q4 active">3.25</td>
     <td class="y24q1 active">3.26</td>
     <td class="y24q2 active">3.27</td>
     <td class="y24q3 active">3.28</td>
@@ -562,11 +555,11 @@ We support whichever version is lower.
     <td class="y26q1"></td>
     <td class="y26q2"></td>
     <td class="y26q3"></td>
+    <td class="y26q4"></td>
   </tr>
   <tr class="maintenance">
     <th>4.x</th>
     <td>30.x-33.x</td>
-    <td class="y23q4"></td>
     <td class="y24q1"></td>
     <td class="y24q2"></td>
     <td class="y24q3"></td>
@@ -575,14 +568,11 @@ We support whichever version is lower.
     <td class="y25q2 active">4.31</td>
     <td class="y25q3 active">4.32</td>
     <td class="y25q4 active">4.33</td>
-    <td class="y26q1 maintenance">4.33</td>
-    <td class="y26q2 maintenance">4.33</td>
-    <td class="y26q3 maintenance">4.33</td>
+    <td class="y26q1 maintenance" colspan=4>4.33</td>
   </tr>
   <tr class="active">
     <th>5.x</th>
     <td>34.x-37.x</td>
-    <td class="y23q4"></td>
     <td class="y24q1"></td>
     <td class="y24q2"></td>
     <td class="y24q3"></td>
@@ -594,6 +584,7 @@ We support whichever version is lower.
     <td class="y26q1 active">5.34</td>
     <td class="y26q2 active">5.35</td>
     <td class="y26q3 active">5.36</td>
+    <td class="y26q4 active">5.37</td>
   </tr>
 </table>
 
@@ -636,7 +627,6 @@ for more details.{{% /alert %}}
   <tr>
     <th>Protobuf PHP</th>
     <th>protoc</th>
-    <th class="y23q4"><span>23Q4</span></th>
     <th class="y24q1"><span>24Q1</span></th>
     <th class="y24q2"><span>24Q2</span></th>
     <th class="y24q3"><span>24Q3</span></th>
@@ -648,11 +638,11 @@ for more details.{{% /alert %}}
     <th class="y26q1"><span>26Q1</span></th>
     <th class="y26q2"><span>26Q2</span></th>
     <th class="y26q3"><span>26Q3</span></th>
+    <th class="y26q4"><span>26Q4</span></th>
   </tr>
   <tr class="end-of-life">
     <th>3.x</th>
     <td>21.x-25.x</td>
-    <td class="y23q4 active">3.25</td>
     <td class="y24q1 maintenance" colspan=4>3.25</td>
     <td class="y25q1"></td>
     <td class="y25q2"></td>
@@ -661,11 +651,11 @@ for more details.{{% /alert %}}
     <td class="y26q1"></td>
     <td class="y26q2"></td>
     <td class="y26q3"></td>
+    <td class="y26q4"></td>
   </tr>
   <tr class="maintenance">
     <th>4.x</th>
     <td>26.x - 33.x</td>
-    <td class="y23q4"></td>
     <td class="y24q1 active">4.26</td>
     <td class="y24q2 active">4.27</td>
     <td class="y24q3 active">4.28</td>
@@ -674,14 +664,11 @@ for more details.{{% /alert %}}
     <td class="y25q2 active">4.31</td>
     <td class="y25q3 active">4.32</td>
     <td class="y25q4 active">4.33</td>
-    <td class="y26q1 maintenance">4.33</td>
-    <td class="y26q2 maintenance">4.33</td>
-    <td class="y26q3 maintenance">4.33</td>
+    <td class="y26q1 maintenance" colspan=4>4.33</td>
   </tr>
     <tr class="active">
     <th>5.x</th>
     <td>34.x+</td>
-    <td class="y23q4"></td>
     <td class="y24q1"></td>
     <td class="y24q2"></td>
     <td class="y24q3"></td>
@@ -693,6 +680,7 @@ for more details.{{% /alert %}}
     <td class="y26q1 active">5.34</td>
     <td class="y26q2 active">5.35</td>
     <td class="y26q3 active">5.36</td>
+    <td class="y26q4 active">5.37</td>
   </tr>
 </table>
 
@@ -741,7 +729,6 @@ For supported versions, see the
   <tr>
     <th>Protobuf Python</th>
     <th>protoc</th>
-    <th class="y23q4"><span>23Q4</span></th>
     <th class="y24q1"><span>24Q1</span></th>
     <th class="y24q2"><span>24Q2</span></th>
     <th class="y24q3"><span>24Q3</span></th>
@@ -753,11 +740,11 @@ For supported versions, see the
     <th class="y26q1"><span>26Q1</span></th>
     <th class="y26q2"><span>26Q2</span></th>
     <th class="y26q3"><span>26Q3</span></th>
+    <th class="y26q4"><span>26Q4</span></th>
   </tr>
   <tr class="end-of-life">
     <th>4.x</th>
     <td>21.x-25.x</td>
-    <td class="y23q4 active">4.25</td>
     <td class="y24q1 maintenance" colspan=4>4.25</td>
     <td class="y25q1"></td>
     <td class="y25q2"></td>
@@ -766,11 +753,11 @@ For supported versions, see the
     <td class="y26q1"></td>
     <td class="y26q2"></td>
     <td class="y26q3"></td>
+    <td class="y26q4"></td>
   </tr>
   <tr class="end-of-life">
     <th>5.x</th>
     <td>26.x-29.x</td>
-    <td class="y23q4"></td>
     <td class="y24q1 active">5.26</td>
     <td class="y24q2 active">5.27</td>
     <td class="y24q3 active">5.28</td>
@@ -779,11 +766,11 @@ For supported versions, see the
     <td class="y26q1"></td>
     <td class="y26q2"></td>
     <td class="y26q3"></td>
+    <td class="y26q4"></td>
   </tr>
   <tr class="maintenance">
     <th>6.x</th>
     <td>30.x-33.x</td>
-    <td class="y23q4"></td>
     <td class="y24q1"></td>
     <td class="y24q2"></td>
     <td class="y24q3"></td>
@@ -792,14 +779,11 @@ For supported versions, see the
     <td class="y25q2 active">6.31</td>
     <td class="y25q3 active">6.32</td>
     <td class="y25q4 active">6.33</td>
-    <td class="y26q1 maintenance">6.33</td>
-    <td class="y26q2 maintenance">6.33</td>
-    <td class="y26q3 maintenance">6.33</td>
+    <td class="y26q1 maintenance" colspan=4>6.33</td>
   </tr>
     <tr class="active">
     <th>7.x</th>
     <td>34.x+</td>
-    <td class="y23q4"></td>
     <td class="y24q1"></td>
     <td class="y24q2"></td>
     <td class="y24q3"></td>
@@ -811,6 +795,7 @@ For supported versions, see the
     <td class="y26q1 active">7.34</td>
     <td class="y26q2 active">7.35</td>
     <td class="y26q3 active">7.36</td>
+    <td class="y26q4 active">7.37</td>
   </tr>
 </table>
 
@@ -849,7 +834,6 @@ For supported versions, see the
   <tr>
     <th>Protobuf Ruby</th>
     <th>protoc</th>
-    <th class="y23q4"><span>23Q4</span></th>
     <th class="y24q1"><span>24Q1</span></th>
     <th class="y24q2"><span>24Q2</span></th>
     <th class="y24q3"><span>24Q3</span></th>
@@ -861,11 +845,11 @@ For supported versions, see the
     <th class="y26q1"><span>26Q1</span></th>
     <th class="y26q2"><span>26Q2</span></th>
     <th class="y26q3"><span>26Q3</span></th>
+    <th class="y26q4"><span>26Q4</span></th>
   </tr>
   <tr class="end-of-life">
     <th>3.x</th>
     <td>21.x-25.x</td>
-    <td class="y23q4 active">3.25</td>
     <td class="y24q1 maintenance" colspan=4>3.25</td>
     <td class="y25q1"></td>
     <td class="y25q2"></td>
@@ -874,11 +858,11 @@ For supported versions, see the
     <td class="y26q1"></td>
     <td class="y26q2"></td>
     <td class="y26q3"></td>
+    <td class="y26q4"></td>
   </tr>
   <tr class="active">
     <th>4.x</th>
     <td>26.x+</td>
-    <td class="y23q4"></td>
     <td class="y24q1 active">4.26</td>
     <td class="y24q2 active">4.27</td>
     <td class="y24q3 active">4.28</td>
@@ -890,6 +874,7 @@ For supported versions, see the
     <td class="y26q1 active">4.34</td>
     <td class="y26q2 active">4.35</td>
     <td class="y26q3 active">4.36</td>
+    <td class="y26q4 active">4.37</td>
   </tr>
 </table>
 
