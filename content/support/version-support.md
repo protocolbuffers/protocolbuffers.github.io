@@ -119,6 +119,12 @@ systems, programming languages, or tools. See the
 [foundational support matrices](https://github.com/google/oss-policies-info/tree/main)
 for supported languages.
 
+**Experimental and internal flags can change at any time.** Any flags whose
+names are prefixed with `experimental_` or `internal_` (such as `protoc`, Bazel,
+or Protobuf language code-generator flags) are unstable or internal-only and are
+not subject to our versioning or breaking change policies. They can be changed
+or removed at any time without public notice.
+
 In general:
 
 *   Minor or patch releases include purely additive or source-compatible updates
